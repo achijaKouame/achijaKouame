@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**achijaKouame/achijaKouame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Achija Kouassi KOUAME
+Data Analyst opérationnel · Conakry, Guinée · FR / EN
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Je transforme la donnée terrain en économies mesurables. I turn field data into measurable savings.
+
+Je suis Chef de projet Télécom et Support Data Analyst chez Africa Armor Security Group. Je suis la consommation de carburant et d'énergie de sites télécom répartis dans plusieurs pays d'Afrique de l'Ouest, je fiabilise les relevés et je construis les contrôles et les tableaux de bord qui servent à décider.
+
+Résultat phare : environ −70 % de pertes carburant en un an pour un client du secteur télécom (données anonymisées).
+
+Ce que j'utilise au quotidien
+Reporting et KPI · Excel avancé (MOS Excel 2016) · Power BI / DAX · SQL (MySQL, PostgreSQL) · pilotage d'opérations multi-sites
+
+Ce que j'apprends
+Python (pandas) · SPSS · en route vers le Data Engineering : pipelines et automatisation. Prochaine étape : publier ici un premier pipeline de données, sur données simulées.
+
+À voir
+Portfolio : études de cas (pertes carburant, collecte standard sur 5 filiales, rapport Power BI multi-pays) et un atelier interactif sur données simulées.
+THOT : assistant virtuel IA multiplateforme, projet personnel terminé, construit seul avec l'aide d'outils d'IA.
+Contact
+LinkedIn · Portfolio · kouameachija7@gmail.com
+
+Les données clients présentées sont anonymisées. Les démonstrations utilisent des données simulées.
