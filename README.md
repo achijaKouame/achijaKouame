@@ -1,7 +1,7 @@
 <img src="https://achijakouame.github.io/assets/logo-ak.svg" width="56" align="left" alt="Logo ak">
 
 ### Achija Kouassi KOUAME
-**Data Analyst opérationnel** · Conakry, Guinée · FR / EN
+**Data Analyst opérationnel** · Conakry · Abidjan · FR / EN
 
 <br clear="left">
 
